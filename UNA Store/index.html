@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNA Store - Liberia</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!--NAVBAR-->
+    <nav>
+        <div class="nav-brand">
+            UNA Store &trade;
+        </div>
+        <ul>
+            <li><a data-module="products"><i class="fa-solid fa-store"></i>Productos</a></li>
+            <li><a data-module="cart"><i class="fa-solid fa-cart-arrow-down"></i>Carrito</a></li>
+            <li><a data-module="users"><i class="fa-solid fa-user"></i>Usuarios</a></li>
+        </ul>
+    </nav>
+    <!--LAYOUT-->
+    <div class="layout">
+        <aside id="aside">
+            <div class="aside-header">
+                <h2>Productos</h2>
+                <span id="counter" class="count">10</span>
+            </div>
+            <div class="aside-search">
+                <input id="search-input" type="search" placeholder="Palabra clave...">
+            </div>
+            <div id="product-list" class="product-list">
+                <!--Renderizamos desde JS-->
+            </div>
+        </aside>
+        <main id="main-content">
+
+        </main>
+    </div>
+    <script src="js/model/productmodel.js"></script>
+    <script src="js/view/productview.js"></script>
+    <script src="js/controller/maincontroller.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded',()=>{
+            /*Controller init*/
+            MainController.init();
+        })
+    </script>
+</body>
+</html>
